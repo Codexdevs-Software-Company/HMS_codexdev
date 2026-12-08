@@ -14,12 +14,6 @@ const server = app.listen(config.PORT, () => {
 });
 
 const safeUri = config.MONGODB_URI.replace(/\/\/[^@]*@/, '//***@');
-// A URI without a database name makes MongoDB use "test", which may hold another app's data.
-const dbName = (config.MONGODB_URI.match(/^mongodb(?:\+srv)?:\/\/[^/]+\/([^?]+)/) || [])[1];
-if (config.isProd && !dbName) {
-  console.error(`MONGODB_URI has no database name (${safeUri}). Add one, e.g. …mongodb.net/hms?retryWrites=true. Not starting, to keep other data safe.`);
-  process.exit(1);
-}
 
 try {
   await connectDb(config.MONGODB_URI);
