@@ -1,0 +1,95 @@
+/* Public clinic website. Colours come from the clinic's brand variables (see theme/theme.js). */
+.site{--w:1120px;background:var(--bg);color:var(--body);min-height:100vh}
+.site h1,.site h2,.site h3{color:var(--ink)}
+.site h2{font-size:clamp(26px,3vw,34px);margin-bottom:24px}
+.site h3{font-size:18px;margin:0}
+.s-wrap{max-width:var(--w);margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:100;background:var(--surface);padding:8px 12px;border-radius:var(--r)}
+
+.s-head{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.s-headin{display:flex;align-items:center;gap:20px;height:68px}
+.s-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);margin-right:auto;min-width:0}
+.s-brand img{height:40px;max-width:140px;object-fit:contain}
+.s-brand b{font:800 18px 'Plus Jakarta Sans',system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.s-nav{display:flex;gap:22px}
+.s-nav a{color:var(--body);text-decoration:none;font-weight:500;font-size:15px}
+.s-nav a:hover{color:var(--navy)}
+
+.s-hero{padding:clamp(40px,7vw,88px) 0;background:linear-gradient(180deg,color-mix(in srgb,var(--brand-primary) 7%,var(--bg)),var(--bg))}
+.s-herogrid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,64px);align-items:center}
+.s-eyebrow{display:inline-block;font:500 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);margin-bottom:14px}
+.s-hero h1{font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-.03em;margin:0 0 16px}
+.s-lead{font-size:clamp(16px,1.6vw,19px);max-width:52ch;margin:0 0 24px}
+.s-big{height:50px;padding:0 22px;font-size:16px}
+.s-owner{margin:20px 0 0;color:var(--muted)}.s-owner b{color:var(--ink)}
+.s-heroart img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px;box-shadow:var(--shr)}
+.s-heropanel{aspect-ratio:4/3;border-radius:20px;background:var(--brand-secondary);color:var(--railInk);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;text-align:center}
+.s-panellogo{max-width:60%;max-height:45%;object-fit:contain;background:#fff;border-radius:16px;padding:16px}
+.s-panelmark{font:800 clamp(48px,8vw,96px) 'Plus Jakarta Sans',sans-serif;color:var(--brand-accent)}
+
+.s-sec{padding:clamp(48px,7vw,88px) 0}
+.s-alt{background:var(--alt)}
+.s-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.s-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--rm);padding:20px;display:flex;flex-direction:column;gap:10px}
+.s-card p{margin:0}
+.s-tag{font:500 11px 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--navy)}
+.s-cardfoot{display:flex;justify-content:space-between;align-items:baseline;margin-top:auto;gap:8px}
+.s-price{font:700 18px 'Plus Jakarta Sans',sans-serif;color:var(--ink)}
+.s-card .btn{align-self:flex-start}
+.s-doc{flex-direction:row;align-items:flex-start;gap:16px}
+.s-doc>div{display:flex;flex-direction:column;gap:6px}
+.s-photo{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none;background:var(--solid)}
+.s-initials{display:grid;place-items:center;color:var(--primaryInk);font:700 24px 'Plus Jakarta Sans',sans-serif}
+.s-role{color:var(--navy);font-weight:500;font-size:14px}
+.s-doc .meta{display:flex;gap:6px;align-items:center}
+
+.s-book{background:color-mix(in srgb,var(--brand-primary) 6%,var(--bg))}
+.s-form{gap:16px;max-width:760px}
+.s-steps{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.s-fs{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.s-fs legend{font-weight:600;color:var(--ink);margin-bottom:8px}
+.s-times{display:flex;flex-wrap:wrap;gap:8px}
+.s-times .chip{min-width:72px}
+.s-done{max-width:640px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+
+.s-two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,56px);align-items:start}
+.s-hours{width:100%;border-collapse:collapse;margin-bottom:16px}
+.s-hours th,.s-hours td{text-align:left;padding:9px 0;border-bottom:1px solid var(--line);font-weight:500}
+.s-hours th{color:var(--ink);width:45%}
+.s-hours tr[aria-current] th,.s-hours tr[aria-current] td{color:var(--navy);font-weight:700}
+.s-holidays{margin-bottom:16px}.s-holidays ul{margin:6px 0 0;padding-left:18px}
+.s-addr{display:flex;gap:8px;align-items:flex-start;margin:0 0 12px}
+.s-map{width:100%;aspect-ratio:4/3;border:0;border-radius:var(--rm);background:var(--alt)}
+.s-contact{list-style:none;padding:0;margin:0 0 16px;display:flex;flex-direction:column;gap:12px}
+.s-contact li{display:flex;gap:10px;align-items:center}
+.s-contact a{color:var(--ink);font-weight:500}
+
+.s-foot{border-top:1px solid var(--line);padding:24px 0;font-size:14px}
+.s-footin{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.s-staff{color:var(--muted)}
+
+.s-wa{position:fixed;right:18px;bottom:18px;z-index:40;display:flex;align-items:center;gap:8px;background:#25D366;color:#0B3B1E;text-decoration:none;font-weight:700;padding:12px 18px 12px 14px;border-radius:999px;box-shadow:0 10px 30px rgb(0 0 0/.25)}
+.s-wa:hover{background:#1FBF5B}
+.s-wa:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+.s-min{display:grid;place-items:center;padding:24px}
+.s-min .s-card{max-width:480px;gap:14px}
+.s-min h1{font-size:28px;margin:0}
+
+@media(max-width:900px){
+  .s-nav{display:none}
+  .s-herogrid,.s-two{grid-template-columns:1fr}
+  .s-heroart{order:-1}
+}
+@media(max-width:600px){
+  .s-headin{height:60px;gap:10px}
+  .s-head .btn{height:40px;padding:0 12px;font-size:14px}
+  .s-steps{grid-template-columns:1fr}
+  .s-doc{flex-direction:column}
+  .s-wa span{display:none}
+  .s-wa{padding:14px}
+}
+/* undo dashboard defaults inside the website */
+.site main{padding:0;max-width:none;display:block}
+.s-hours th{background:none;font-size:15px;color:var(--ink);white-space:normal}

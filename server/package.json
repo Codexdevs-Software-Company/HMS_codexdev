@@ -1,0 +1,35 @@
+{
+  "name": "@codexdev/hms-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HMS staff API \u2014 Express + MongoDB",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch --env-file=.env src/index.js",
+    "start": "node --env-file=.env src/index.js",
+    "seed": "node --env-file=.env src/seed.js",
+    "test": "node --import ./test/setup.mjs --test",
+    "migrate": "node --env-file=.env src/migrate-multiclinic.js",
+    "test:api": "node --import ./test/setup.mjs --test test/api.test.js",
+    "reminders": "node --env-file=.env src/reminders.js",
+    "purge-clinic": "node --env-file=.env src/purge-clinic.js"
+  },
+  "engines": {
+    "node": ">=20.6"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.4"
+  }
+}
